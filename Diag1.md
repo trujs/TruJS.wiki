@@ -1,1 +1,1 @@
-![Alt text](diagram1.svg)
+![Alt text](diagram1.svg?sanitize=true)
