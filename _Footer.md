@@ -1,1 +1,1 @@
-footer
+If you are new to TruJS [Start Here](../Start-Here).
