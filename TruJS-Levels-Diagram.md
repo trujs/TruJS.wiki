@@ -1,0 +1,1 @@
+![levels diagram](resources/diagram1.svg?sanitize=true)
