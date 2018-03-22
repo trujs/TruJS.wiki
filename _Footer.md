@@ -1,1 +1,1 @@
-If you are new to TruJS [Start Here](../wiki/Start-Here).
+If you are new to TruJS [Start Here](/trujs/TruJS/wiki/Start-Here).
