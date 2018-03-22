@@ -1,3 +1,5 @@
+<style>
+    color: green;
+</style>
 [TruJS Platform](./platform)
-
-    [Start Here](./start-here)
+[Start Here](./start-here)
