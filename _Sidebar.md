@@ -1,5 +1,8 @@
 * [TruJS Platform](/trujs/TruJS/wiki)
     * [Start Here](/trujs/TruJS/wiki/start-here)
+    * [Layer 1](/trujs/TruJS/wiki/layer1)
+    * [Layer 2](/trujs/TruJS/wiki/layer2)
+    * [Layer 3](/trujs/TruJS/wiki/layer3)
 * [TruJS.compile](/trujs/TruJS.compile/wiki)
 * [TruJS.test](/trujs/TruJS.test/wiki)
 * [TruJS.simpleViewSystem](/trujs/TruJS.simpleViewSystem/wiki)
