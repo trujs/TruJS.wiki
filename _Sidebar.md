@@ -1,2 +1,2 @@
-[TruJS Platform](./platform)
-[Start Here](./start-here)
+* [TruJS Platform](./platform)
+    * [Start Here](./start-here)
