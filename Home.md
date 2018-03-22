@@ -8,7 +8,7 @@ _Checkout the [TruJS Levels Diagram](./trujs-levels-diagram) for a quick glance 
 
 #### Compiler
 
-The compiler uses five steps to organize compile operations; file collection, pre-compiler, assembler, formatter, and post-compiler. A _compiler type_ implements handlers for one, more or all steps. 
+The compiler uses five steps to organize compile operations; file collection, pre-compiler, assembler, formatter, and post-compiler. A _compiler type_ implements handlers for one, more or all of those steps.
 
 #### Test System
 
