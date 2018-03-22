@@ -1,4 +1,4 @@
-* [TruJS Platform](/trujs/TruJS/wiki)
+* [TruJS Platform](/trujs/TruJS/wiki/TruJS-Platform)
     * [Start Here](/trujs/TruJS/wiki/start-here)
     * [Layer 1](/trujs/TruJS/wiki/layer1)
     * [Layer 2](/trujs/TruJS/wiki/layer2)
