@@ -1,5 +1,6 @@
 * [TruJS Platform](/trujs/TruJS/wiki)
     * [Start Here](/trujs/TruJS/wiki/start-here)
+    * [Layers Diagram](/trujs/TruJS/wiki/trujs-levels-diagram)
     * [Layer 1](/trujs/TruJS/wiki/layer-1)
     * [Layer 2](/trujs/TruJS/wiki/layer-2)
     * [Layer 3](/trujs/TruJS/wiki/layer-3)
