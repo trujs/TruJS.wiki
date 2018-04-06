@@ -1,1 +1,0 @@
-![levels diagram](https://raw.githubusercontent.com/wiki/trujs/TruJS/resources/diagram1.svg?sanitize=true)
