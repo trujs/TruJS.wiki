@@ -2,7 +2,10 @@ _If you are new to TruJS, this is a great place to start. Welcome._
 
 ## Introduction
 
-TruJS is a development platform for **full stack** _JavaScript_ applications; compatible with both NodeJS and modern browsers. It began as an experiment to test a hypothesis that _JavaScript_ would be more effective if the **class/inheritance** model is replaced with something more suited to the language's uniqueness.
+TruJS is a development platform for **full stack** _JavaScript_ applications; compatible with both NodeJS and modern browsers. 
+
+It began as an experiment to get familiar with some of the industry best practices -- such as Inversion of Control (IoC), Dependency Injection (DI), Code to Contract, and Test Driven Development (TDD) -- as well as testing a hypothesis that _JavaScript_ would be more effective if the class/inheritance model was replaced with something more suited to the language's uniqueness.
+
 * JIT Compile
 * Closures
 * Prototype Chaining
@@ -12,29 +15,29 @@ TruJS is a development platform for **full stack** _JavaScript_ applications; co
 * Dynamic Scope
 * Coercion
 
-It was also a way to get familiar with some of the industry best practices, such as Inversion of Control (IoC), implemented using Dependency Injection (DI), which enables Code to Contract and Test Driven Development (TDD).
+The base of the TruJS platform is comprised of three layers that define the TruJS grammar; how to build and organize TruJS applications.
 
-## The Layered Model
+1. [LAYER 1](./layer1) - Factory / Worker
+2. [LAYER 2](./layer2) - Dependency Injection
+3. [LAYER 3](./layer3) - IoC Container
+
+#### LAYER 1
+
+JavaScript is missing the required functionality to fully implement the class/inheritance model, but is that a big deal? There are other ways of implementing encapsulation, polymorphism, and extension.
+
+Layer 1 replaces 
+
+#### LAYER 2
+
+ 
+
+#### LAYER 3
 
 
-
-##### [LAYER 1](./layer1)
-
-It starts with a style of writing code, replacing the popular class/inheritance model with a factory/worker pattern; something more suitable for the JavaScript language ([Layer 1](./layer1)). 
-
-##### [LAYER 2](./layer2)
-
-Then it employs dependency injection to determine the arguments for the factory function calls ([Layer 2](./layer2)). 
-
-##### [LAYER 3](./layer3)
-
-Finally, an IOC container is provided for centralizing the resolution of dependencies ([Layer 3](./layer3)).
 
 ### Utilities
 
 To help facilitate the TruJS patterns and follow best practices, TruJS includes, among others, a [compiler](/trujs/TruJS.compile/wiki), a [test system](/trujs/TruJS.test/wiki), a [view system](/trujs/TruJS.simpleViewSystem/wiki), and a [routing system](/trujs/TruJS.simpleViewSystem/wiki/routing). These systems promote Test Driven Development, Dependency Injection, Inversion of Control, and implements a structured way of writing and organizing JavaScript applications.
-
-_Checkout the [TruJS Levels Diagram](./trujs-levels-diagram) for a quick glance at how the levels stack up._
 
 ##### Compiler
 
