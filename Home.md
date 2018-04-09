@@ -9,9 +9,9 @@ It began as an experiment to get familiar with some of the industry best practic
 * JIT Compile
 * Closures
 * Prototype Chaining
-* Object methods - create, keys, getPrototypeOf
-* Property Descriptors - defineProperties, defineProperty
-* Lexical Scoping - const, var, let
+* Object Methods
+* Property Descriptors
+* Lexical Scoping
 * Dynamic Scope
 * Coercion
 
