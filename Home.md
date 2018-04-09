@@ -2,16 +2,16 @@ _If you are new to TruJS, this is a great place to start. Welcome._
 
 ## Introduction
 
-TruJS is a development platform for **full stack** _JavaScript_ applications; compatible with both NodeJS and modern browsers. 
+TruJS is a development platform for **full stack** _JavaScript_ applications; compatible with NodeJS and modern browsers. 
 
 It began as an experiment to get familiar with some of the industry best practices -- such as Inversion of Control (IoC), Dependency Injection (DI), Code to Contract, and Test Driven Development (TDD) -- as well as testing a hypothesis that _JavaScript_ would be more effective if the class/inheritance model was replaced with something more suited to the language's uniqueness.
 
 * JIT Compile
 * Closures
 * Prototype Chaining
-* Object methods: create, keys, etc...
-* Property Descriptors 
-* Lexical Scoping: const, var, let
+* Object methods - create, keys, getPrototypeOf
+* Property Descriptors - defineProperties, defineProperty
+* Lexical Scoping - const, var, let
 * Dynamic Scope
 * Coercion
 
