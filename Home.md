@@ -4,10 +4,11 @@ _If you are new to TruJS, this is a great place to start. Welcome._
 
 TruJS is a development platform for **full stack** _JavaScript_ applications; compatible with NodeJS and modern browsers. 
 
-It began as an experiment to get familiar with some of the industry best practices -- such as Inversion of Control (IoC), Dependency Injection (DI), Code to Contract, and Test Driven Development (TDD) -- as well as testing a hypothesis that _JavaScript_ would be more effective if the class/inheritance model was replaced with something more suited to the language's uniqueness.
+It began as an experiment to get familiar with some of the industry best practices -- Inversion of Control (IoC), Dependency Injection (DI), Code to Contract, and Test Driven Development (TDD) -- as well as to provide a way to test the hypothesis that _JavaScript_ would be more effective if the _class/inheritance_ model was replaced with something more suited to the language's uniqueness.
 
 * JIT Compile
-* Closures
+* Closure
+* Promise
 * Prototype Chaining
 * Object Methods
 * Property Descriptors
@@ -21,11 +22,11 @@ The base of the TruJS platform is comprised of three layers that define the TruJ
 2. [LAYER 2](./layer2) - Dependency Injection
 3. [LAYER 3](./layer3) - IoC Container
 
-To help facilitate the TruJS patterns and follow best practices, TruJS includes, among others, a 
+The TruJS platform includes a few utilities to help facilitate the TruJS patterns and follow best practices
 
 * [COMPILER](/trujs/TruJS.compile/wiki) - collect, pre-compile, assemble, format, post-compile, output
 * [TEST SYSTEM](/trujs/TruJS.test/wiki) - arrange, act, assert
 * [VIEW SYSTEM](/trujs/TruJS.simpleViewSystem/wiki) - expression, template, view, state, controller
-* [ROUTING SYSTEM](/trujs/TruJS.simpleViewSystem/wiki/routing) - app, router, middlware
+* [ROUTING SYSTEM](/trujs/TruJS.compile/wiki/routing) - app, router, middlware
 
 These systems promote Inversion of Control (IoC), Dependency Injection (DI), Test Driven Development (TDD), and provide a structured way of writing and organizing JavaScript applications.
