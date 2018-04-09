@@ -28,4 +28,4 @@ To help facilitate the TruJS patterns and follow best practices, TruJS includes,
 * [VIEW SYSTEM](/trujs/TruJS.simpleViewSystem/wiki) - expression, template, view, state, controller
 * [ROUTING SYSTEM](/trujs/TruJS.simpleViewSystem/wiki/routing) - app, router, middlware
 
-These systems promote Inversion of Control (IoC), Dependency Injection (DI), Test Driven Development (TDD), and provides a structured way of writing and organizing JavaScript applications.
+These systems promote Inversion of Control (IoC), Dependency Injection (DI), Test Driven Development (TDD), and provide a structured way of writing and organizing JavaScript applications.
