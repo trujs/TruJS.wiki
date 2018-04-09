@@ -21,4 +21,11 @@ The base of the TruJS platform is comprised of three layers that define the TruJ
 2. [LAYER 2](./layer2) - Dependency Injection
 3. [LAYER 3](./layer3) - IoC Container
 
+To help facilitate the TruJS patterns and follow best practices, TruJS includes, among others, a 
 
+* [COMPILER](/trujs/TruJS.compile/wiki) - collect, pre-compile, assemble, format, post-compile, output
+* [TEST SYSTEM](/trujs/TruJS.test/wiki) - arrange, act, assert
+* [VIEW SYSTEM](/trujs/TruJS.simpleViewSystem/wiki) - expression, template, view, state, controller
+* [ROUTING SYSTEM](/trujs/TruJS.simpleViewSystem/wiki/routing) - app, router, middlware
+
+These systems promote Test Driven Development, Dependency Injection, Inversion of Control, and implements a structured way of writing and organizing JavaScript applications.
