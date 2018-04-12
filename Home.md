@@ -6,7 +6,7 @@ _If you are new to, or less familiar with, the JavaScript language, may I sugges
 
 TruJS is a development platform for **full stack** `JavaScript` applications; compatible with NodeJS and modern browsers. 
 
-> This is not another `JavaScript` framework, TruJS is a `JavaScript` platform based on a simplified way of creating and organizing application components, and empowered with several utilities and libraries, which help implement ideas like Single Page Applications (SPA) running on Service Oriented Architecture (SOA).
+> This is not another `JavaScript` framework, TruJS is a `JavaScript` platform based on a simplified way of creating and organizing application components, and empowered with several utilities and libraries.
 
 TruJS began as an experiment to get familiar with some of the current industry best practices -- Inversion of Control (IoC), Dependency Injection (DI), Code to Contract, and Test Driven Development (TDD) -- along with testing the hypothesis that `JavaScript` would be more effective if the class/inheritance model was completely replaced with patterns more suited to the language's uniqueness.
 
