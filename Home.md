@@ -4,7 +4,11 @@ _If you are new to, or less familiar with, the JavaScript language, may I sugges
 
 ## Introduction
 
-TruJS is a development platform for **full stack** `JavaScript` applications; compatible with NodeJS and modern browsers. 
+TruJS is a development platform for **full stack** `JavaScript` applications; compatible with NodeJS and modern browsers.
+
+##### TruJS Project
+
+A TruJS project entry point is the `manifest.json` file, which is the configuration file that the [COMPILER](/trujs/TruJS.compile/wiki) uses to build the project output. 
 
 > This is not another `JavaScript` framework, TruJS is a `JavaScript` platform based on a simplified way of creating and organizing application components, and empowered with several utilities and libraries.
 
