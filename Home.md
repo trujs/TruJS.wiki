@@ -1,5 +1,3 @@
-_If you are new to TruJS, this is a great place to start. Welcome._
-
 _If you are new to, or less familiar with, the JavaScript language, may I suggest [Effective JavaScript](https://www.amazon.com/s/ref=nb_sb_noss_2?url=search-alias%3Ddigital-text&field-keywords=Effective+JavaScript) and the [You Don't Know JS](https://www.amazon.com/s/ref=nb_sb_noss?url=search-alias%3Ddigital-text&field-keywords=you+don%27t+know+js&rh=n%3A133140011%2Ck%3Ayou+don%27t+know+js) Series._
 
 ## Introduction
