@@ -4,15 +4,7 @@ _If you are new to, or less familiar with, the JavaScript language, may I sugges
 
 TruJS is a development platform for **full stack** `JavaScript` applications, using NodeJS and modern browsers.
 
-
-
-##### TruJS Project
-
-A TruJS project entry point is the `manifest.json` file, which is the configuration file that the [COMPILER](/trujs/TruJS.compile/wiki) uses to build the project output. 
-
-> This is not another `JavaScript` framework, TruJS is a `JavaScript` platform based on a simplified way of creating and organizing application components, and empowered with several utilities and libraries.
-
-TruJS began as an experiment to get familiar with some of the current industry best practices -- Inversion of Control (IoC), Dependency Injection (DI), Code to Contract, and Test Driven Development (TDD) -- along with testing the hypothesis that `JavaScript` would be more effective if the class/inheritance model was completely replaced with patterns more suited to the language's uniqueness.
+It began as an experiment to get familiar with -- Inversion of Control (IoC), Dependency Injection (DI), Code to Contract, and Test Driven Development (TDD) -- along with testing a hypothesis that `JavaScript` would be more effective if the class/inheritance model was completely abandoned and replaced with patterns more suited to the language's uniqueness.
 
 * JIT Compile
 * Closure
@@ -36,5 +28,3 @@ The TruJS platform includes a few utilities to help facilitate the TruJS pattern
 * [TEST SYSTEM](/trujs/TruJS.test/wiki) - arrange, act, assert
 * [VIEW SYSTEM](/trujs/TruJS.simpleViewSystem/wiki) - expression, template, view, state, controller
 * [ROUTING SYSTEM](/trujs/TruJS.compile/wiki/routing) - app, router, middlware
-
-These systems promote Inversion of Control (IoC), Dependency Injection (DI), Test Driven Development (TDD), and provide a structured way of writing and organizing JavaScript applications.
