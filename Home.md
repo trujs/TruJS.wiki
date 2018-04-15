@@ -9,10 +9,11 @@ _The TruJS platform requires advance knowledge of the `JavaScript` language. If 
 ### Objectives
 
 * Abandon and Replace Class-Based Model
-* Provide a Development Structure
+* Provide Structured Development using Patterns
 * Incorporate Dependency Injection
 * Create Unit Tests for Everything
 * Implement Test Driven Development
+* Create Micro-Module Environment
 
 ### Layers
 
@@ -30,3 +31,6 @@ The TruJS platform includes a few utilities to help facilitate the TruJS pattern
 * [TEST SYSTEM](/trujs/TruJS.test/wiki) - arrange, act, assert
 * [VIEW SYSTEM](/trujs/TruJS.simpleViewSystem/wiki) - expression, template, view, state, controller
 * [ROUTING SYSTEM](/trujs/TruJS.compile/wiki/routing) - app, router, middlware
+
+### Micro-Module Environment
+
