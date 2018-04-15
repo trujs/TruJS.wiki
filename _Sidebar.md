@@ -1,6 +1,5 @@
 * [TruJS Platform](/trujs/TruJS/wiki)
     * [Layer 1](/trujs/TruJS/wiki/layer-1)
-        - [In-Depth Analysis](/trujs/TruJS/wiki/Layer-1-In-Depth)
     * [Layer 2](/trujs/TruJS/wiki/layer-2)
     * [Layer 3](/trujs/TruJS/wiki/layer-3)
 * [TruJS.compile](/trujs/TruJS.compile/wiki)
