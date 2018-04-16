@@ -9,11 +9,10 @@ _The TruJS platform requires advance knowledge of the `JavaScript` language. If 
 ### Objectives
 
 * Abandon and Replace Class-Based Model
-* Provide Structured Development using Patterns
-* Incorporate Dependency Injection
-* Create Unit Tests for Everything
-* Implement Test Driven Development
+* Provide Structured Development using Simplified Patterns
 * Create [Micro-Module](#micro-module-environment) Environment
+* Incorporate Dependency Injection
+* Implement Test Driven Development
 
 ### Layers
 
@@ -29,8 +28,13 @@ The TruJS platform includes a few utilities to help facilitate the TruJS pattern
 
 * [COMPILER](/trujs/TruJS.compile/wiki) - collect, pre-compile, assemble, format, post-compile, output
 * [TEST SYSTEM](/trujs/TruJS.test/wiki) - arrange, act, assert
-* [VIEW SYSTEM](/trujs/TruJS.simpleViewSystem/wiki) - expression, template, view, state, controller
+* [VIEW SYSTEM](/trujs/TruJS.simpleViewSystem/wiki) - view, state, controller
 * [ROUTING SYSTEM](/trujs/TruJS.compile/wiki/routing) - app, router, middlware
 
 ### Micro-Module Environment
 
+A factory, being a function, has its own internal lexical scope. The variables and functions declared inside a factory are private (unless exposed in a closure or as a property). Dependencies are resolved externally and provided to the factory upon execution, rather than being created internally by the factory.
+
+This creates a micro environment, which contains only the code necessary to perform a specific task; whether that is using external dependencies in a specific manner or sequence, creating unique functionality, or a combination of the two. In this way you can consider a factory a unit, and separating functionality into units creates a modular environment.
+
+A TruJS factory is a micro-module and a TruJS application is a grouping of these micro-module factories.
