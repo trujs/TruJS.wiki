@@ -33,7 +33,7 @@ The TruJS platform includes a few utilities to help facilitate the TruJS pattern
 
 ### Micro-Module Environment
 
-A factory, being a function, has its own internal lexical scope. The variables and functions declared inside a factory are private (unless exposed in a closure or as a property). Dependencies are resolved externally and provided to the factory upon execution, rather than being created internally by the factory.
+A factory, being a function, has its own internal lexical scope. The variables and functions declared inside a factory are private. Dependencies are resolved externally and provided to the factory upon execution, rather than being created internally by the factory.
 
 This creates a micro environment, which contains only the code necessary to perform a specific task; whether that is using external dependencies in a specific manner or sequence, creating unique functionality, or a combination of the two. In this way you can consider a factory a unit, and separating functionality into units creates a modular environment.
 
