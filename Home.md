@@ -37,4 +37,4 @@ A factory, being a function, has its own internal lexical scope. The variables a
 
 A factory is the smallest self contained **unit** in the TruJS system (classified as a dependency) . It doesn't matter who is executing it as long as the appropriate external dependencies are provided; making it highly portable.
 
-This was a high priority item so we can stop dragging entire frameworks along with our applications.
+This was a high priority item so we can stop dragging entire frameworks along with our `JavaScript` applications.
