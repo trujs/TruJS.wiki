@@ -10,9 +10,9 @@ _The TruJS platform requires advance knowledge of the `JavaScript` language. If 
 
 * Abandon and Replace Class-Based Model
 * Provide Structured Development using Simplified Patterns
-* Create [Micro-Module](#micro-module-environment) Environment
 * Incorporate Dependency Injection and Inversion of Control
 * Implement Test Driven Development
+* Create a [Micro-Module](#micro-module-environment) Environment
 
 ### Layers
 
