@@ -4,7 +4,7 @@
 
 ###### FACTORY
 
-A **factory** is simply a function whose parameters represent external **dependencies** and whose return value is a **worker**.
+A **factory** is simply a function whose parameters represent external **dependencies** and whose return value is a **worker type**.
 
 ```javascript
 function _Factory(dependency1, dependency2) { 
