@@ -22,7 +22,7 @@ The TruJS platform is comprised of three layers that define the TruJS grammar; h
 2. [LAYER 2](./layer-2) - Dependency Injection
 3. [LAYER 3](./layer-3) - IoC Container
 
-![layers](/resources/layers-diagram.svg?sanitize=true)
+[layers](./resources/layers-diagram.svg?sanitize=true)
 
 ### Utilities
 
