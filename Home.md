@@ -37,4 +37,4 @@ A factory, being a function, has its own internal lexical scope. The variables a
 
 A factory is the smallest self contained **unit** in the TruJS system (classified as a dependency) . It doesn't matter who is executing it as long as the appropriate external dependencies are provided; making it highly portable.
 
-Separating functionality into smaller units creates a modular environment. Small and concise factories creates a micro-module environment. 
+Separating functionality into smaller units create a modular environment. Small and concise factories creates a micro-module environment. 
