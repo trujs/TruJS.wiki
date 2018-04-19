@@ -4,7 +4,7 @@
 
 ###### FACTORY
 
-A **factory** is simply a function whose parameters represent external **dependencies** and whose return value is a **worker type**.
+A **factory** is simply a function whose parameters represent external **dependencies** and whose return value is a [**worker type**](#worker-type). 
 
 ```javascript
 function _Factory(dependency1, dependency2) { 
@@ -14,6 +14,8 @@ function _Factory(dependency1, dependency2) {
     };
 }
 ```
+
+
 
 ###### WORKER TYPE
 
@@ -26,7 +28,26 @@ If the factory returns a function, that function is called a **worker function**
 
 ###### EXTERNAL DEPENDENCIES
 
-External dependencies are passed to the factory upon execution, as function parameters. Any dependencies, would be resolved, before the factory's execution. Parameter names represent the abstract dependency, not the concrete, so the names should not use any concrete namespaces.
+External dependencies are passed to the factory upon execution, as function parameters. Parameter names represent the abstract dependency, not the concrete, so the parameters should not use any concrete names; i.e. with namespaces. This promotes code decoupling, 
+
+GOOD
+```javascript
+function _Factory(fileLoader, db_conn_mySql) {
+
+}
+```
+NOT SO GOOD
+```javascript
+function _Factory(TruJS_fs_fileLoader, TruJS_db_conn_mySql) {
+
+}
+```
+
+Any dependencies need to be resolved before the factory's execution (it's not the factory's job to resolve dependencies).
+
+####### DEPENDENCY PATH NOTATION
+
+
 
 ###### SCOPE
 
