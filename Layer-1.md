@@ -26,7 +26,7 @@ If the factory returns a function, that function is called a **worker function**
 
 ###### EXTERNAL DEPENDENCIES
 
-Any external dependencies required by the factory, or factory's worker, are passed to the factory upon execution, as function parameters. Any abstract dependency at this point would be resolved before the factory's execution.
+External dependencies are passed to the factory upon execution, as function parameters. Any dependencies, would be resolved, before the factory's execution. Parameter names represent the abstract dependency, not the concrete, so the names should not use any concrete namespaces.
 
 ###### SCOPE
 
