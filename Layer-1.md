@@ -2,6 +2,8 @@
 
 **LAYER 1** is the foundation of the TruJS platform; similar to how the _class_ is the foundation to the class-base model. It uses the factory / worker pattern for encapsulation and modularity.
 
+_[Layers Overview](./layers-overview)_
+
 ###### FACTORY
 
 A **factory** is simply a function whose parameters represent external **dependencies** and whose return value is a **worker type**.
