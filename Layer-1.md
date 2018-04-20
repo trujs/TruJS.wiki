@@ -4,17 +4,7 @@
 
 ###### FACTORY
 
-A **factory** is simply a function whose parameters represent external **dependencies** and whose return value is a [**worker type**](#worker-type). 
-
-```javascript
-function _Factory(dependency1, dependency2) { 
-
-    return function Worker() {
-
-    };
-}
-```
-
+A **factory** is simply a function whose parameters represent external **dependencies** and whose return value is a **worker type**.
 
 
 ###### WORKER TYPE
@@ -25,6 +15,31 @@ If the factory returns a function, that function is called a **worker function**
 |-----------|-----------|
 |Worker Function|A closure that captures the factory's lexical scope|
 |Worker Object  |An object that was created within the factory's lexical scope|
+
+```javascript
+function _Factory(dependency1, dependency2) { 
+
+    return function Worker() {
+
+    };
+}
+```
+or
+```javascript
+function _Factory(dependency1, dependency2) { 
+
+    return Object.create(null, {
+        "prop": {
+            "enumerable": true
+            , "value": 2
+        }
+        , "method": {
+            "enumerable": true
+            , "value": function () {}
+        }
+    });
+}
+```
 
 ###### EXTERNAL DEPENDENCIES
 
@@ -45,7 +60,7 @@ function _Factory(TruJS_fs_fileLoader, TruJS_db_conn_mySql) {
 
 Any dependencies need to be resolved before the factory's execution (it's not the factory's job to resolve dependencies).
 
-####### DEPENDENCY PATH NOTATION
+###### DEPENDENCY PATH NOTATION
 
 
 
