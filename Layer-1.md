@@ -11,7 +11,18 @@ A **factory** is simply a function whose parameters represent external **depende
 ```javascript
 function _Factory(dependency1, dependency2) { 
 
-    return function Worker() {
+    return function Worker(param1, param2) {
+
+    };
+}
+```
+
+Notice the use of an underscore for the factory function name above (_Factory). This is so the factory and worker functions can share the same name, one with an underscore and one without. I've found this makes it easier to determine the context when troubleshooting issues. 
+
+```javascript
+function _PathParser() {
+
+    return function PathParser() {
 
     };
 }
@@ -53,22 +64,23 @@ function _Factory(dependency1, dependency2) {
 
 ###### EXTERNAL DEPENDENCIES
 
-External dependencies are passed to the factory upon execution, as function parameters. Parameter names represent the abstract dependency, not the concrete, so the parameters should not use any concrete names; i.e. with namespaces. This promotes code decoupling, 
+External dependencies are passed to the factory upon execution, as function parameters. Parameter names represent the abstract dependency, not the concrete, so the parameters should not use any concrete names; i.e. with namespaces. This promotes code decoupling.
 
-GOOD
+_GOOD_
 ```javascript
 function _Factory(fileLoader, db_conn_mySql) {
 
 }
 ```
-NOT SO GOOD
+
+_NOT SO GOOD_
 ```javascript
 function _Factory(TruJS_fs_fileLoader, TruJS_db_conn_mySql) {
 
 }
 ```
 
-Any dependencies need to be resolved before the factory's execution (it's not the factory's job to resolve dependencies).
+
 
 ###### DEPENDENCY PATH NOTATION
 
