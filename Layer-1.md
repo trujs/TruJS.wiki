@@ -37,6 +37,7 @@ If the factory returns a function, that function is called a **worker function**
 |Worker Function|A closure that captures the factory's lexical scope|
 |Worker Object  |An object that was created within the factory's lexical scope|
 
+**WORKER FUNCTION**
 ```javascript
 function _Factory(dependency1, dependency2) { 
 
@@ -45,7 +46,10 @@ function _Factory(dependency1, dependency2) {
     };
 }
 ```
+
 or
+
+**WORKER OBJECT**
 ```javascript
 function _Factory(dependency1, dependency2) { 
 
