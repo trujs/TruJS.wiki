@@ -1,8 +1,8 @@
 _[Layers Overview](./layers-overview)_
 
-## Layer 1: Factory / Worker
+## Layer 1: Factory-Worker
 
-**LAYER 1** is the foundation of the TruJS platform; similar to how the _class_ is the foundation to the class-base model. It uses the factory / worker pattern for encapsulation and modularity.
+**LAYER 1** is the foundation of the TruJS platform; similar to how the _class_ is the foundation to the class-based model. It uses the factory-worker pattern for encapsulation and modularity.
 
 ##### FACTORY
 
@@ -17,7 +17,7 @@ function _Factory(dependency1, dependency2) {
 }
 ```
 
-Notice the use of an underscore for the factory function name above (_Factory). This is so the factory and worker functions can share the same name, one with an underscore and one without. I've found this makes it easier to determine the context when troubleshooting issues. 
+Notice the use of an underscore for the factory function name above (_Factory). This is so the factory and worker functions can share the same name, one with an underscore and one without. I've found this makes it easier to determine the execution context when troubleshooting issues. 
 
 ```javascript
 function _PathParser() {
@@ -91,13 +91,3 @@ function _Factory(TruJS_fs_fileLoader, TruJS_db_conn_mySql) {
 ##### SCOPE
 
 Anything within the factory's execution context is said to be in the **factory's lexical scope**. Anything within a worker function's execution context is said to be within the **worker's lexical scope**. Anything within a worker object method is considered to be within the worker object's **dynamic scope**.
-
-
-
-
-
-
-
-
-
-
