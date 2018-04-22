@@ -12,7 +12,7 @@ _The TruJS platform requires advance knowledge of the `JavaScript` language. For
 * Provide a structured way of developing using intuitive patterns
 * Incorporate Dependency Injection and Inversion of Control
 * Implement Test Driven Development
-* Create a [Micro-Module](#micro-module-environment) environment
+* Create a [Micro-Module](/trujs/TruJS/wiki/Micro-Module-Environment) environment
 
 ### Layers
 
