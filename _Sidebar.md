@@ -1,5 +1,5 @@
 * [TruJS Platform](/trujs/TruJS/wiki)
-    * [Micro-Module Environment](/trujs/TruJS/wiki/Micro-Module-Environment)
+    * [Micro-Module](/trujs/TruJS/wiki/Micro-Module-Environment)
     * [Layers Overview](/trujs/TruJS/wiki/layers-overview)
     * [Layer 1](/trujs/TruJS/wiki/layer-1)
     * [Layer 2](/trujs/TruJS/wiki/layer-2)
