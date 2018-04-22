@@ -2,6 +2,7 @@
     * [Micro-Module](/trujs/TruJS/wiki/Micro-Module-Environment)
     * [Layers Overview](/trujs/TruJS/wiki/layers-overview)
     * [Layer 1](/trujs/TruJS/wiki/layer-1)
+        * [Patterns](/trujs/TruJS/wiki/Layer-1-Patterns)
     * [Layer 2](/trujs/TruJS/wiki/layer-2)
     * [Layer 3](/trujs/TruJS/wiki/layer-3)
 * [TruJS.compile](/trujs/TruJS.compile/wiki)
