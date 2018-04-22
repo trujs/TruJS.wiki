@@ -1,5 +1,3 @@
-## Layer-1 Patterns
-
 |Pattern|Description|Purpose|
 |:--------|:------------|:---|
 |_Routine_|A worker-function singleton|Create an executable grouping of functionality that can be called 1..n times without side effects|
