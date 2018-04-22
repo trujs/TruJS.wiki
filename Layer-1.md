@@ -1,8 +1,6 @@
-_[Layers Overview](./layers-overview)_
+## Factory-Worker
 
-## Layer 1: Factory-Worker
-
-**LAYER 1** is the foundation of the TruJS platform; similar to how the _class_ is the foundation of the _class-based_ model. It uses the factory-worker pattern for encapsulation and modularity.
+Layer 1 is the foundation of the TruJS platform; similar to how the _class_ is the foundation of the _class-based_ model. It uses the factory-worker pattern for encapsulation and modularity.
 
 ##### FACTORY
 
@@ -69,6 +67,8 @@ function _Factory(dependency1, dependency2) {
 ##### MULTIPLICITY
 
 A factory could be considered either an _initializer_ or a _singleton_. If the factory is meant only to produce one worker, it is considered a **singleton**. Otherwise the factory is meant to produce more than one worker and is considered an **initializer**.
+
+|
 
 ##### CONSUMER
 
