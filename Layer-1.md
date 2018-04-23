@@ -64,18 +64,18 @@ function _Factory(dependency1, dependency2) {
 }
 ```
 
-## EXTERNAL DEPENDENCIES
+## External Dependencies
 
-External dependencies are passed to the factory upon execution, as function parameters. Parameter names represent the abstract dependency, not the concrete, so the parameters should not use any concrete names; i.e. with namespaces. This promotes code decoupling.
+External dependencies are passed to the factory upon it's execution, as function parameters. Parameter names represent the abstract dependency, not the concrete, so the parameters should not use any concrete names; i.e. with namespaces. This promotes code decoupling.
 
-###### GOOD
+###### Good
 ```javascript
 function _Factory(fileLoader, db_conn_mySql) {
 
 }
 ```
 
-###### NOT SO GOOD
+###### Not So Good
 ```javascript
 function _Factory(TruJS_fs_fileLoader, TruJS_db_conn_mySql) {
 
@@ -86,12 +86,11 @@ function _Factory(TruJS_fs_fileLoader, TruJS_db_conn_mySql) {
 
 Even though the dependency names used by a factory shouldn't be tied to namespaces, they can have a fully qualified abstract path; e.g. "db_conn_mySql". Use underscores similar to how you use dot notation, a single underscore represents a path separator.
 
-## CONSUMER
+## Consumer
 
 Anything that uses the factory as a dependency is considered a consumer of the factory. The consumer decides what the factory's abstract dependencies are resolved to.
 
-
-## SCOPE
+## Scope
 
 Anything within the factory's execution context is said to be in the **factory's lexical scope**. Anything within a worker function's execution context is said to be within the **worker's lexical scope**. Anything within a worker object method is considered to be within the worker object's **dynamic scope**.
 
