@@ -4,6 +4,8 @@ TruJS is a development platform for **full stack** `JavaScript` applications, us
 
 It began as an experiment to get more familiar with the `JavaScript` language, learn about -- Inversion of Control (IoC), Dependency Injection (DI), Code to Contract, Unit Tests and Test Driven Development (TDD) -- and to test a hypothesis that `JavaScript` would be more effective if the class-based model was completely abandoned and replaced with patterns more suited to the language's uniqueness.
 
+[micro-module](https://raw.githubusercontent.com/wiki/trujs/TruJS/resources/factory-diagram.svg?sanitize=true)
+
 _The TruJS platform requires advance knowledge of the `JavaScript` language. For many years I treated `JavaScript` like a third rate language, not taking the time to actually learn it. If you are like me and could use some deep `JavaScript` knowledge, may I suggest [Effective JavaScript](https://www.amazon.com/s/ref=nb_sb_noss_2?url=search-alias%3Ddigital-text&field-keywords=Effective+JavaScript) and the [You Don't Know JS](https://www.amazon.com/s/ref=nb_sb_noss?url=search-alias%3Ddigital-text&field-keywords=you+don%27t+know+js&rh=n%3A133140011%2Ck%3Ayou+don%27t+know+js) Series._
 
 ### Objectives
