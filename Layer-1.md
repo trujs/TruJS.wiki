@@ -86,7 +86,8 @@ function _Factory(TruJS_fs_fileLoader, TruJS_db_conn_mySql) {
 
 ###### DEPENDENCY PATH NOTATION
 
-Even though the dependency names used by a factory shouldn't be tied to namespaces, they can have a fully qualified abstract path; e.g. "db_conn_mySql". Use underscores similar to how you use dot notation, a single underscore represents a path separator.
+Even though the dependency names used by a factory shouldn't be tied to namespaces, they can have a fully qualified abstract path; e.g. "db_conn_mySql". Use underscores similar to how you use dot notation, a single underscore represents a path separator. `db_conn_mySql` === `db.conn.mySql`
+
 
 ## Consumer
 
