@@ -1,4 +1,4 @@
-A factory, being a function, has its own internal lexical scope. The variables and functions declared inside a factory are private. Dependencies are resolved externally and provided to the factory as arguments (rather than being created internally by the factory).
+A factory, being a function, has its own internal lexical scope. The variables and functions declared inside a factory are private. Dependencies are resolved externally and provided to the factory as arguments.
 
 The factory contains only the code necessary to fulfill its specific purpose; whether that includes using external dependencies, defining new logic, or anything in between. A factory does not create any dependencies.
 
