@@ -6,4 +6,4 @@ A factory is the smallest self contained **unit** in the TruJS system (classifie
 
 Separating functionality into smaller units create a modular environment. Small and concise factories creates a micro-module environment; requiring only the factories that are needed, not an entire framework.
 
-[layers](https://raw.githubusercontent.com/wiki/trujs/TruJS/resources/micro-module-diagram.svg?sanitize=true)
+![layers](https://raw.githubusercontent.com/wiki/trujs/TruJS/resources/micro-module-diagram.svg?sanitize=true)
