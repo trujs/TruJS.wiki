@@ -68,7 +68,7 @@ function _Factory(dependency1, dependency2) {
 
 ## External Dependencies
 
-External dependencies are passed to the factory upon it's execution, as function parameters. Parameter names represent the abstract dependency, not the concrete, so the parameters should not use any concrete names; i.e. with namespaces. This promotes code decoupling.
+External dependencies are passed to the factory as function parameters. Parameter names represent the abstract dependency, not the concrete, so the parameters should not use any concrete names; i.e. with namespaces. This promotes code decoupling.
 
 ###### Good
 ```javascript
