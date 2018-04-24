@@ -8,7 +8,7 @@ _The TruJS platform requires advance knowledge of the `JavaScript` language. For
 
 ### Objectives
 
-* Abandon and replace the Class-Based model
+* Abandon and replace the class-based model
 * Provide a structured way of developing using intuitive patterns
 * Incorporate Dependency Injection and Inversion of Control
 * Implement Test Driven Development
