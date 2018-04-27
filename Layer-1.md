@@ -91,9 +91,82 @@ Even though the dependency names used by a factory shouldn't be tied to namespac
 
 ## Consumer
 
-Anything that uses the factory as a dependency is considered a consumer of the factory. The consumer decides what the factory's abstract dependencies are resolved to.
+Anything that uses the factory as a dependency is considered a consumer of the factory. The consumer decides what the factory's abstract dependencies are resolved to before it is executed.
 
 ## Scope
 
-Anything within the factory's execution context is said to be in the **factory's lexical scope**. Anything within a worker function's execution context is said to be within the **worker's lexical scope**. Anything within a worker object method is considered to be within the worker object's **dynamic scope**.
+Anything within the factory's execution context is said to be in the **factory's lexical scope**. Anything within a worker function's execution context is said to be within the **worker's lexical scope**.
+
+Anything within a worker object method is considered to be within the worker object's **dynamic scope**.
+
+```javascript
+/**
+* @factory
+*/
+function _PathParser(depend1, depend2) {
+    /*
+    * Factory lexical scope
+    *   - Private Constants
+    *   - Private Variables
+    *   - Private Functions
+    *   
+    *   - The factory lexical scope is created
+    *     every time the factory function is 
+    *     called.
+    *     
+    ************************ */
+    
+    /**
+    * @worker
+    */
+    return function PathParser(param1, param2) {
+        /*
+        * Worker lexical scope
+        *  - The worker lexical scope is created
+        *    every time the worker function is
+        *    called.
+        *
+        *  - Only add functions and variables
+        *    to the worker lexical scope if an 
+        *    instance of said asset is required
+        *    per worker execution.
+        *    
+        ************************ */
+    };
+}
+```
+
+```javascript
+/**
+* @factory
+*/
+function _PathParser(depend1, depend2) {
+    /*
+    * Factory lexical scope
+    *   - Private Constants
+    *   - Private Variables
+    *   - Private Functions
+    *   
+    *   - The factory lexical scope is created
+    *     every time the factory function is 
+    *     called.
+    *     
+    ************************ */
+    
+    /**
+    * @worker
+    */
+    return Object.create(null, {
+        "method": {
+            "enumerable": true
+            , "value": function (methodParam1) {
+                /*
+                * Worker object dynamic scope
+                */
+            })
+        }
+    });
+}
+```
+
 
