@@ -142,7 +142,7 @@ function _PathParser(depend1, depend2) {
 /**
 * @factory
 */
-function _PathParser(depend1, depend2) {
+function _PathInit(depend1, depend2) {
     /*
     * Factory lexical scope
     *   - Private Constants
