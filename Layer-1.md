@@ -162,6 +162,8 @@ function _PathParser(depend1, depend2) {
             , "value": function (methodParam1) {
                 /*
                 * Worker object dynamic scope
+                * 
+                * Method lexical scope
                 */
             })
         }
