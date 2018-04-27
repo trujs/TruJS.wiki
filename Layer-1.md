@@ -93,6 +93,8 @@ Even though the dependency names used by a factory shouldn't be tied to namespac
 
 Anything that uses the factory as a dependency is considered a consumer of the factory. The consumer decides what the factory's abstract dependencies are resolved to before it is executed.
 
+The consumer uses the factory's contract to determine what dependencies are needed.
+
 ## Scope
 
 Anything within the factory's execution context is said to be in the **factory's lexical scope**. Anything within a worker function's execution context is said to be within the **worker's lexical scope**.
@@ -170,5 +172,4 @@ function _PathParser(depend1, depend2) {
     });
 }
 ```
-
 
