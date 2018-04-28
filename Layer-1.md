@@ -102,6 +102,7 @@ Anything within the factory's execution context is said to be within the **facto
 
 Anything within a worker object method is considered to be within the worker object's **dynamic scope**.
 
+###### Factory and Worker Function Scopes
 ```javascript
 /**
 * @factory
@@ -139,6 +140,7 @@ function _PathParser(depend1, depend2) {
 }
 ```
 
+###### Worker Object Scopes
 ```javascript
 /**
 * @factory
