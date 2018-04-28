@@ -18,7 +18,7 @@ _The TruJS platform requires advance knowledge of the `JavaScript` language. For
 
 The TruJS platform is comprised of three layers that define the TruJS grammar; how to build and organize TruJS applications.
 
-1. [LAYER 1](./layer-1) - Factory / Worker
+1. [LAYER 1](./layer-1) - Factory-Worker
 2. [LAYER 2](./layer-2) - Dependency Injection
 3. [LAYER 3](./layer-3) - IoC Container
 
