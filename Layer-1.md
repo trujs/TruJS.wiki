@@ -98,7 +98,7 @@ The consumer can use the factory's contract to determine the concretes or static
 
 ## Scope
 
-Anything within the factory's execution context is said to be in the **factory's lexical scope**. Anything within a worker function's execution context is said to be within the **worker's lexical scope**.
+Anything within the factory's execution context is said to be within the **factory's lexical scope**. Anything within a worker function's execution context is said to be within the **worker's lexical scope**.
 
 Anything within a worker object method is considered to be within the worker object's **dynamic scope**.
 
