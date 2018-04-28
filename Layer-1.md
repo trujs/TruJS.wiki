@@ -92,9 +92,9 @@ Even though the dependency names used by a factory shouldn't be tied to namespac
 
 ## Consumer
 
-Anything that uses the factory as a dependency is considered a consumer of the factory. The consumer decides what the factory's abstract dependencies are resolved to before it is executed.
+Anything that uses the factory as a dependency is considered a consumer of the factory. The consumer decides the concrete parameter values that will be used for the factory execution.
 
-The consumer uses the factory's contract to determine what dependencies are needed.
+The consumer can use the factory's contract to determine the concretes or statically assign them.
 
 ## Scope
 
