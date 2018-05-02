@@ -1,2 +1,23 @@
-The factory-worker pattern replaces several aspects of the class-base model, but public properties still need a home.
+An interesting pattern emerges when you replace the class-base model with the factory-worker model; the data domain is separated from the logic.
 
+The factory-worker model assumes the responsibility for 2/3 of what the class-based model does, leaving behind public properties. A property could be thought of as a simple key-value pair, and a grouping of properties a collection. In `JavaScript` a generic object is a just that, a collection.
+
+> An application's logic is contained in the factories, and data in generic collections.
+
+###### CLASS-BASED
+* Constructor
+* Private fields
+* Private functions
+* Public methods
+* **_Public properties_**
+* **_Inheritance_**
+
+###### FACTORY-WORKER
+* Factory Execution
+* Factory-Scoped Variables
+* Factory-Scoped Functions
+* Worker
+
+_static assets are omitted for simplicity, but are replace with the factory-worker model_
+
+![data-domain-diagram](https://raw.githubusercontent.com/wiki/trujs/TruJS/resources/data-domain-diagram.svg?sanitize=true)
