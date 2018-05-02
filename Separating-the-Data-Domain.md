@@ -18,6 +18,6 @@ This results in an application's logic being contained in the factories, and its
 * Factory-Scoped Functions
 * Worker
 
-_static assets are omitted for simplicity, but are replace with the factory-worker model_
+_static assets are omitted for simplicity, but are replaced with the factory-worker model_
 
 ![data-domain-diagram](https://raw.githubusercontent.com/wiki/trujs/TruJS/resources/data-domain-diagram.svg?sanitize=true)
