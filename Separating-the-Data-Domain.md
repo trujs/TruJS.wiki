@@ -1,6 +1,6 @@
 An interesting pattern emerges when you replace the class-base model with the factory-worker model; the data domain is separated from the logic.
 
-The factory-worker model assumes the responsibility for 2/3 of what the class-based model does, leaving behind public properties (and inheritance). A property could be thought of as a simple key-value pair, and a grouping of properties a collection. In `JavaScript` a generic object is a just that, a collection.
+The factory-worker model assumes the responsibility for 2/3 of what the class-based model does, leaving behind public properties (and inheritance). A property could be thought of as a simple _key-value pair_, and a grouping of properties a collection. In `JavaScript` a generic object is a just that, a collection.
 
 
 ###### COLLECTION
