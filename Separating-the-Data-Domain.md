@@ -12,7 +12,7 @@ The factory-worker model assumes the responsibility for 2/3 of what the class-ba
 }
 ```
 
-This results in an application's logic being contained in the factories, and its data in generic collections. One **can** exist without the other.
+This results in an application's **logic** being contained within the factories, and its **data** in generic collections. One _can_ exist without the other.
 
 ###### CLASS-BASED
 * Constructor
