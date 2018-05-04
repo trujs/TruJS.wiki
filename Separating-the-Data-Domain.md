@@ -2,6 +2,16 @@ An interesting pattern emerges when you replace the class-base model with the fa
 
 The factory-worker model assumes the responsibility for 2/3 of what the class-based model does, leaving behind public properties (and inheritance). A property could be thought of as a simple key-value pair, and a grouping of properties a collection. In `JavaScript` a generic object is a just that, a collection.
 
+
+###### COLLECTION
+```json
+{
+    "key1": "value1"
+    , "key2": "value2"
+    , "key3": "value3"
+}
+```
+
 This results in an application's logic being contained in the factories, and its data in generic collections. One **can** exist without the other.
 
 ###### CLASS-BASED
