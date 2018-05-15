@@ -17,17 +17,6 @@ function _Factory(dependency1, dependency2) {
 }
 ```
 
-Notice the use of an underscore for the factory function name above; __Factory_. This allows the factory and worker functions to share the same name, one with an underscore and one without. This helps in determining the execution context during troubleshooting.
-
-```javascript
-function _PathParser() {
-
-    return function PathParser() {
-
-    };
-}
-```
-
 #### WORKER
 
 If the factory returns a function, that function is called a **worker function**. If it returns an object, that object is called a **worker object**. If the factory returns anything else, then it's not a very good factory at all.
