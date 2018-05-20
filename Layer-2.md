@@ -1,4 +1,4 @@
-**Layer 2** describes dependencies, one of which we learned about in **Layer 1**, _factories_. 
+**Layer 2** describes dependencies, one of which we learned about in **Layer 1**, the _factory_. 
 
 ##### Dependencies
 
@@ -12,20 +12,19 @@ A dependency should have a _contract_, whether is exists in gray matter or exten
 
 ```javascript
 /**
-* Description of what the factory's purpose is
+* A description of the factory's purpose
 * @factory
+* @singleton
 * @dependency {function} depend1 A function that performs some task
 * @dependency {object} depend2 An object that holds the factory's configuration
 */
-/**[@dependencies({
-      "depend1": ["Ns.path._Task",[]]
-    , "depend2": ["Ns.path.Config",[],false]
-})]*/
 function _Factory(depend1, depend2) {
 
     /**
+    * Worker description
     * @worker
-    * @param {object} param1 A worker parameter
+    * @synchronous true
+    * @param {object} param1 A worker function parameter
     * @returns {boolean} success
     */
     return function Worker(param1) {
@@ -33,3 +32,17 @@ function _Factory(depend1, depend2) {
     };
 }
 ```
+
+In the example above, using modified JSDoc notation, the factory's contract shows:
+
+* The factory's description
+* Some information about the factory; its a singleton
+* Explanation of required dependencies
+* The worker's description
+* Some information about the worker; its a synchronous function
+* The worker's parameters
+* The worker's return value
+
+We can tell from the contract, programmatically, that this factory is meant to be ran once (singleton), requires two dependencies (depend1, depend2), and returns a worker function.
+
+This is fairly superficial until we add document generation. 
