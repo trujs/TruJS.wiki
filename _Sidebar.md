@@ -6,6 +6,7 @@
         * [Patterns](/trujs/TruJS/wiki/Layer-1-Patterns)
     * [Layer 2](/trujs/TruJS/wiki/layer-2)
         * [Code to Contract](/trujs/TruJS/wiki/Code-to-Contract)
+        * [Dependency Chain](/trujs/TruJS/wiki/Dependency-Chain)
     * [Layer 3](/trujs/TruJS/wiki/layer-3)
 * [TruJS.compile](/trujs/TruJS.compile/wiki)
 * [TruJS.test](/trujs/TruJS.test/wiki)
