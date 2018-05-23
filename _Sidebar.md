@@ -3,7 +3,7 @@
     * [Layers Overview](/trujs/TruJS/wiki/layers-overview)
     * [Layer 1](/trujs/TruJS/wiki/layer-1)
         * [Dependency Path](/trujs/TruJS/wiki/Dependency-Path-Notation)
-        * [Scope](/trujs/TruJS/wiki/Scope)
+        * [Factory Scopes](/trujs/TruJS/wiki/Factory-Scopes)
         * [Data Domain](/trujs/TruJS/wiki/Separating-the-Data-Domain)
         * [Patterns](/trujs/TruJS/wiki/Layer-1-Patterns)
     * [Layer 2](/trujs/TruJS/wiki/layer-2)
