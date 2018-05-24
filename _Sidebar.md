@@ -6,7 +6,7 @@
         * [Data Domain](/trujs/TruJS/wiki/Separating-the-Data-Domain)
         * [Patterns](/trujs/TruJS/wiki/Layer-1-Patterns)
     * [Layer 2](/trujs/TruJS/wiki/layer-2)
-        * [Dependency Collection](/trujs/TruJS/wiki/Abstract-Dependency-Collection)
+        * [`Dependency Collection`](/trujs/TruJS/wiki/Abstract-Dependency-Collection)
         * [Dependency Path](/trujs/TruJS/wiki/Dependency-Path-Notation)
         * [Code to Contract](/trujs/TruJS/wiki/Code-to-Contract)
         * [Dependency Chain](/trujs/TruJS/wiki/Dependency-Chain)
