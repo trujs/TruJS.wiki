@@ -40,4 +40,3 @@ We can tell from the contract, programmatically, that this factory is meant to b
 This seems fairly superficial until document generation and analysis become a requirement.
 
 By decorating the factory with these attributes, we can generate documentation that helps developers understand the factory, as well as perform dependency chain analysis.
-
