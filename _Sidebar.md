@@ -10,7 +10,6 @@
         * [Code to Contract](/trujs/TruJS/wiki/Code-to-Contract)
         * [Consumer](/trujs/TruJS/wiki/Consumer)
         * [Dependency Path](/trujs/TruJS/wiki/Dependency-Path-Notation)
-        * [Code to Contract](/trujs/TruJS/wiki/Code-to-Contract)
         * [Dependency Chain](/trujs/TruJS/wiki/Dependency-Chain)
         * [Test Driven Dev](/trujs/TruJS/wiki/Test-Driven-Development)
     * [Layer 3](/trujs/TruJS/wiki/layer-3)
