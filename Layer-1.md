@@ -2,14 +2,14 @@ Layer 1 is the foundation of the TruJS platform; similar to how the _class_ is t
 
 ![factory](https://raw.githubusercontent.com/wiki/trujs/TruJS/resources/factory-diagram.svg?sanitize=true)
 
-### Explore
+## Explore
 
 * [External Dependencies](/trujs/TruJS/wiki/External-Dependencies)
 * [Factory Scopes](/trujs/TruJS/wiki/Factory-Scopes)
 * [Data Domain](/trujs/TruJS/wiki/Separating-the-Data-Domain)
 * [Layer 1 Patterns](/trujs/TruJS/wiki/Layer-1-Patterns)
 
-### In Depth
+## In Depth
 
 ##### FACTORY
 
