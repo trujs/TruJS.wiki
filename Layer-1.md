@@ -9,6 +9,8 @@ Layer 1 is the foundation of the TruJS platform; similar to how the _class_ is t
 * [Data Domain](/trujs/TruJS/wiki/Separating-the-Data-Domain)
 * [Layer 1 Patterns](/trujs/TruJS/wiki/Layer-1-Patterns)
 
+*****************************************************************************************************
+
 #### FACTORY
 
 A **factory** is simply a function whose parameters represent external **dependencies** and whose return value is a **worker type**.
