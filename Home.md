@@ -2,7 +2,12 @@
 
 TruJS is a development platform for **full stack** `JavaScript` applications, using NodeJS and modern browsers. It provides methodologies and supporting functionality for creating applications using only `JavaScript`. No need to learn a different server side language, like C#, Ruby, or PHP.
 
-It has a view system for UI development, a routing system for creating Service Oriented Architectures, a compiler to assemble projects, and a test system for unit, function, and integration test.
+It has a view system for UI development, a routing system for creating Service Oriented Architectures, a compiler to assemble projects, and a test system for unit, functional and integration testing.
+
+## Explore
+
+* [Micro-Module](/trujs/TruJS/wiki/Micro-Module-Environment)
+* [Layers Overview](/trujs/TruJS/wiki/layers-overview)
 
 ## In Depth
 
