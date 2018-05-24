@@ -1,21 +1,4 @@
-Dependency path notation is a method that describes how to find a dependency within an **Abstract Dependency Collection**. It provides a way to decouple the physical name space of a dependency like `TruJS.db.mySql.conn`, with an abstract name space like `db.mySql.conn`.
-
-Rather than the _consumer _telling the IoC container what the concrete should be, this technique disconnects dependency resolution from the _consumer _and removes the need to rename factory function parameters when one concrete dependency is traded out for another.
-
-For example, in the code below, we decide that the `TruJS_workflow` steps need to be traded out for custom steps in the `MyApp_workflow` name space. We would need to update the factory function in four places, violating the open/closed principle.
-
-```javascript
-function _Start(TruJS_workflow_step1, TruJS_workflow_step2) {
-    
-    return function Start(data) {
-        return 
-        TruJS_workflow_step1(data)
-        .then(function (results) {
-            return TruJS_workflow_step2(results);
-        });
-    };
-}
-```
+Dependency path notation is a method to describe where a dependency can be found in a **Dependency Tree**. 
 
 #### Notation
 
