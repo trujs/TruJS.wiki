@@ -14,7 +14,7 @@ To avoid unnecessarily long dependency paths, a dependency path can be prefixed 
 |:--- |:--- |:--- |
 | An underscore between words| `ns_factory` | Describe the hierarchy of a dependency<br>starting at the root of the **Dependency<br>Tree** |
 | An underscore prefixing the path| `_oauth` | Describe the hierarchy of a dependency<br>starting at the consumer's level of the<br>dependency tree |
-| 2..n underscores prefixing the path| `__main` | Describe the hierarchy of a dependency<br>starting at the consumer's level of the<br>**Dependency Tree**, and then traversing up<br>n - 1 nodes |
+| 2..n underscores prefixing the path| `__main` | Describe the hierarchy of a dependency<br>starting at the consumer's level of the<br>**Dependency Tree**, and then traversing<br>up n - 1 nodes |
 
 ###### EXAMPLES
 
