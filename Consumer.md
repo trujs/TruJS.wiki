@@ -1,0 +1,1 @@
+A consumer is anything that requires a dependency. Since dependencies can require other dependencies, a dependency can also be a consumer.
