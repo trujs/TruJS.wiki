@@ -41,4 +41,4 @@ The TruJS platform includes a few utilities to help facilitate the TruJS pattern
 * [TEST SYSTEM](/trujs/TruJS.test/wiki) - arrange, act, assert
 * [VIEW SYSTEM](/trujs/TruJS.simpleViewSystem/wiki) - view, state, controller
 * [ROUTING SYSTEM](/trujs/TruJS.compile/wiki/routing) - app, router, middlware
-* [DOCUMENT GENERATION](/trujs/TruJS.compile/wiki/Document-Generation) - 
+* [DOCUMENT GENERATION](/trujs/TruJS.compile/wiki/Document-Generation) - _coming soon_
