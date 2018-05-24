@@ -1,5 +1,3 @@
-## Factory-Worker
-
 Layer 1 is the foundation of the TruJS platform; similar to how the _class_ is the foundation of the _class-based_ model. It uses the factory-worker pattern for encapsulation and modularity.
 
 ![factory](https://raw.githubusercontent.com/wiki/trujs/TruJS/resources/factory-diagram.svg?sanitize=true)
