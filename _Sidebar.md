@@ -2,6 +2,7 @@
     * [Micro-Module](/trujs/TruJS/wiki/Micro-Module-Environment)
     * [Layers Overview](/trujs/TruJS/wiki/layers-overview)
     * [Layer 1](/trujs/TruJS/wiki/layer-1)
+        * [Dependency Collection](/trujs/TruJS/wiki/Abstract-Dependency-Collection)
         * [Dependency Path](/trujs/TruJS/wiki/Dependency-Path-Notation)
         * [Factory Scopes](/trujs/TruJS/wiki/Factory-Scopes)
         * [Data Domain](/trujs/TruJS/wiki/Separating-the-Data-Domain)
