@@ -71,12 +71,6 @@ function _Factory(TruJS_fs_fileLoader, TruJS_db_conn_mySql) {
 }
 ```
 
-## Consumer
-
-Anything that uses the factory as a dependency is considered a consumer of the factory. The consumer decides the concrete parameter values that will be used for the factory execution.
-
-The consumer can use the factory's contract to determine the concretes or they can be statically assigned by the developer.
-
 ## Scope
 
 Anything within the factory's execution context is said to be within the **factory's lexical scope**. Anything within a worker function's execution context is said to be within the **worker's lexical scope**.
