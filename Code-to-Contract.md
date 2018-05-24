@@ -33,7 +33,7 @@ In the example above, using modified JSDoc notation, the factory's contract show
 * The worker's parameters
 * The worker's return value
 
-We can tell from the contract, programmatically, that this factory is meant to be ran once (singleton), requires two dependencies (depend1, depend2), and returns a worker function. That the worker is a synchronous function (synchronous true) that takes a single parameter (param1). Finally, the worker returns a boolean value.
+We can tell from the contract, programmatically, that this factory is meant to be ran once (singleton), requires two dependencies (depend1, depend2), and returns a worker function. That the worker is a synchronous function (synchronous true) and has a single parameter (param1). Finally, the worker returns a boolean value.
 
 This seems fairly superficial until document generation and analysis become a requirement.
 
