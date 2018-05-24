@@ -1,4 +1,4 @@
-Dependency path notation is a method to describe where a dependency can be found in a **Dependency Tree**. 
+Dependency path notation is a method to describe where a dependency can be found in a **Dependency Tree**.
 
 #### Notation
 
