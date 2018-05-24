@@ -2,6 +2,13 @@ Layer 1 is the foundation of the TruJS platform; similar to how the _class_ is t
 
 ![factory](https://raw.githubusercontent.com/wiki/trujs/TruJS/resources/factory-diagram.svg?sanitize=true)
 
+###### EXPLORE
+
+* [External Dependencies](/trujs/TruJS/wiki/External-Dependencies)
+* [Factory Scopes](/trujs/TruJS/wiki/Factory-Scopes)
+* [Data Domain](/trujs/TruJS/wiki/Separating-the-Data-Domain)
+* [Patterns](/trujs/TruJS/wiki/Layer-1-Patterns)
+
 #### FACTORY
 
 A **factory** is simply a function whose parameters represent external **dependencies** and whose return value is a **worker type**.
