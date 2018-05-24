@@ -6,8 +6,8 @@ It has a view system for UI development, a routing system for creating Service O
 
 ## Explore
 
-* [Micro-Module](/trujs/TruJS/wiki/Micro-Module-Environment)
 * [Layers Overview](/trujs/TruJS/wiki/layers-overview)
+* [Micro-Module Environment](/trujs/TruJS/wiki/Micro-Module-Environment)
 
 ## In Depth
 
