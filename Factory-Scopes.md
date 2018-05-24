@@ -1,6 +1,8 @@
 Anything within the factory's execution context is said to be within the **factory's lexical scope**. Anything within a worker function's execution context is said to be within the **worker's lexical scope**.
 
-Anything within a worker object method is considered to be within the worker object's **dynamic scope**.
+Anything within a worker object method is considered to be within the worker **object's dynamic scope** and the **method's lexical scope**.
+
+To help flatten the **scope chain**, place all functions within the factory's scope, and limiting the worker's scope to only closures.
 
 ###### Factory and Worker Function Scopes
 ```javascript
