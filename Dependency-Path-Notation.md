@@ -56,4 +56,4 @@ A dependency tree is a collection of dependencies, with a hierarchy for organiza
 
 #### Abstract Dependency Collection
 
-An abstract dependency collection is a dependency tree that maps abstract name spaces to concrete values.
+An abstract dependency collection is a dependency tree that maps abstract name spaces to concrete values. More on this in Layer 3.
