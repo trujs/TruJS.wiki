@@ -1,5 +1,28 @@
 Dependency path notation is a method to describe where a dependency can be found in a **Dependency Tree**.
 
+#### Dependency Tree
+
+A dependency tree is a collection of dependencies, with a hierarchy for organization, using abstract name spaces.
+
+###### EXAMPLE
+
+```json
+{
+    "views": {
+        "login": {}
+        , "user": {}
+    }
+    , "controllers": {
+        "login": {}
+        , "user": {}
+    }
+    , "data": {
+        "login": {}
+        , "user": {}
+    }
+}
+```
+
 #### Notation
 
 Dependency path notation is easy to learn, it's similar to dot notation, just using underscores, with some additional functionality. The use of underscores is required since `JavaScript` function parameter names can't have dots in them.
