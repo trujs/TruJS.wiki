@@ -27,7 +27,7 @@ A dependency tree is a collection of dependencies, with a hierarchy for organiza
 
 Dependency path notation is easy to learn, it's similar to dot notation, just using underscores, with some additional functionality. Underscores are required since `JavaScript` function parameter names can't have dots in them.
 
-Each path represent a location in a **Dependency Tree** within an **Abstract Dependency Collection**. The `controllers_login_view` path points to a dependency named `view` within the `login` name space, which is within the `controllers` name space.
+Each path represents a location in a **Dependency Tree** within an **Abstract Dependency Collection**. The `controllers_login_view` path points to a dependency named `view` within the `login` name space, which is within the `controllers` name space.
 
 To avoid unnecessarily long dependency paths, a dependency path can be prefixed with 1..n underscores to tell the IoC container to start at the current name space rather than at the root of the tree.
 
