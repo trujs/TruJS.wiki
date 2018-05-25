@@ -26,7 +26,7 @@ function _Factory(depend1, depend2) {
 In the example above, using modified JSDoc notation, the factory's contract shows:
 
 * The factory's description
-* Some information about the factory; its a singleton
+* Some information about the factory; it's a singleton
 * Explanation of required dependencies
 * The worker's description
 * Some information about the worker; its a synchronous function
