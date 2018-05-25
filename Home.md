@@ -4,7 +4,7 @@ TruJS is a development platform for **full stack** `JavaScript` applications, us
 
 The methodologies are built based on the modern `JavaScript` interpreter, making the optimization and interpretation more efficient. This approach, along with the idea of a micro-module environment, empowers developers to create performant applications with small file sizes.
 
-It has a view system for UI development, a routing system for creating Service Oriented Architectures, a compiler to assemble projects, and a test system for unit, functional and integration testing.
+It has a view system for UI development, a routing system for creating Service Oriented Architectures, a compiler to assemble projects, and a test system for various types of testing.
 
 ## Explore
 
