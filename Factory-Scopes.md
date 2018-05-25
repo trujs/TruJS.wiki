@@ -35,7 +35,8 @@ function _PathParser(depend1, depend2) {
         *  - Only add functions and variables
         *    to the worker lexical scope if an 
         *    instance of said asset is required
-        *    per worker execution.
+        *    per worker execution. This helps
+        *    keep the scope chain flat
         *    
         ************************ */
     };
