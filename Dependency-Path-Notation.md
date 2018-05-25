@@ -1,27 +1,5 @@
 Dependency path notation is a method to describe where a dependency can be found in a **Dependency Tree**.
 
-#### Dependency Tree
-
-A dependency tree is a collection of dependencies, with a hierarchy for organization, using abstract name spaces.
-
-###### EXAMPLE
-
-```json
-{
-    "views": {
-        "login": {}
-        , "user": {}
-    }
-    , "controllers": {
-        "login": {}
-        , "user": {}
-    }
-    , "data": {
-        "login": {}
-        , "user": {}
-    }
-}
-```
 
 #### Notation
 
@@ -52,4 +30,26 @@ controllers_login_view == controllers.login.view
 _task2 == ns.workflow.step1.task2
 __step2_task1 == ns.workflow.step2.task1
 ___controllers_user == ns.controllers.user
+```
+#### Dependency Tree
+
+A dependency tree is a collection of dependencies, with a hierarchy for organization, using abstract name spaces.
+
+###### EXAMPLE
+
+```json
+{
+    "views": {
+        "login": {}
+        , "user": {}
+    }
+    , "controllers": {
+        "login": {}
+        , "user": {}
+    }
+    , "data": {
+        "login": {}
+        , "user": {}
+    }
+}
 ```
