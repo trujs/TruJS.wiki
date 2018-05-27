@@ -1,4 +1,17 @@
-A dependency should have a _contract_, whether is exists in gray matter or extensively documented. The contract explains what the dependency's purpose is, what inputs it expects, potentially any outputs, and any external dependencies required.
+**Coding to a Contract** in the TruJS platform can be anything from having an idea that lives solely in gray matter, to an extensively planned and documented design.
+
+The idea is to think about a dependency as a separate and distinct asset. It exists to perform a specific task, regardless of where it is used, who is using it, or how it is being used. 
+
+This information is needed to author effective unit tests, can identify areas of high complexity, and helps establish a list of external dependencies.
+
+* Purpose
+* External Dependencies
+* Inputs
+* Output
+
+Coding to a contract is, somewhat, implemented intrinsically by the factory-worker pattern. The factory function conveys dependency requirements, although slightly rudimentarily, using the parameter names. The factory name helps describe what the factory's purpose is; though descriptive, future proof names are hard to come by (at least for me).
+
+###### EXAMPLE
 
 ```javascript
 /**
@@ -23,7 +36,7 @@ function _Factory(depend1, depend2) {
 }
 ```
 
-In the example above, using modified JSDoc notation, the factory's contract shows:
+In the code above, using modified JSDoc notation, the factory's contract shows:
 
 * The factory's description
 * Some information about the factory; it's a singleton
