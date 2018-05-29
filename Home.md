@@ -30,7 +30,7 @@ It began as an experiment to get more familiar with the `JavaScript` language, l
 The TruJS platform is comprised of three layers that define the TruJS grammar; how to build and organize TruJS applications.
 
 1. [LAYER 1](./layer-1) - Factory-Worker
-2. [LAYER 2](./layer-2) - Dependency Injection
+2. [LAYER 2](./layer-2) - Dependencies
 3. [LAYER 3](./layer-3) - IoC Container
 
 ### Utilities
