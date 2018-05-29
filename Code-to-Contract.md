@@ -12,7 +12,7 @@ The contract can describe:
 
 #### Code Documenting Itself
 
-Having descriptive names is a great start, but there are limitations when using this method by itself. Names that make sense one week can be totally nonsensical the next (it's all about frame of mind). What is intuitive and common sense to one developer might not work for another. Using super descriptive names increase characters and reduces readability.
+Having descriptive names is a great start, but there are limitations when using this method by itself. Names that make sense one week can be totally nonsensical the next (it's all about frame of mind). What is intuitive and common sense to one developer might not work for another. Using super descriptive names increases size and reduces readability.
 
 #### Structured Comments
 
