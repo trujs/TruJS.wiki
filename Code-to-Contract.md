@@ -2,7 +2,7 @@
 
 The idea is to think about a dependency as a separate and distinct asset. It exists to perform a specific task, regardless of where it is used, who is using it, or how it is being used. It's a sand-boxed, micro-environment, in which external dependencies are supplied rather than generated internally.
 
-The contract can describes:
+The contract can describe:
 
 * Purpose
 * Attributes
