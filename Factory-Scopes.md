@@ -28,7 +28,8 @@ To keep the **scope chain** relatively flat, place all functions within the fact
             * Worker scope
 
 ``` javascript
-//starting from the global scope, create the root scope using an IIFE
+//starting from the global scope
+// create the root scope using an IIFE
 (function root() {
     //create the factory scope
     function _Factory(depend1) {
