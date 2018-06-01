@@ -18,12 +18,57 @@ Placing the worker function or object within the factory's lexical scope gives t
 
 The scope chain for a worker function starts within the worker function, then up to the factory, then, preferably, an intermediate name space scope, and then the global scope.
 
+To keep the **scope chain** relatively flat, place all functions within the factory's scope, and limit the worker's scope to only closures that truly require the **worker's lexical scope**.
+
+###### Relatively Flat Scope Chain
+
 * Global scope
     * Name space root scope
         * Factory scope
             * Worker scope
 
-To keep the **scope chain** relatively flat, place all functions within the factory's scope, and limit the worker's scope to only closures that truly require the **worker's lexical scope**.
+``` javascript
+//starting from the global scope, create the root scope using an IIFE
+(function root() {
+    //create the factory scope
+    function _Factory(depend1) {
+        //create the worker scope
+        return function Worker(param1) {
+
+        };
+    };
+});
+```
+
+###### Less Flat Scope Chain
+
+* Global scope
+    * Name space root scope
+        * Factory scope
+            * Worker scope
+                * Inner function scope
+
+``` javascript
+//starting from the global scope
+// create the root scope using an IIFE
+(function root() {
+    //create the factory scope
+    function _Factory(depend1) {
+        //create the worker scope, worker closure
+        return function Worker(param1) {
+            //create worker closure inner function
+            function inner(num) {
+
+            }
+            inner(param1);
+        };
+    }
+});
+```
+
+Other than the obvious readability issue, this scope chain is somewhat costly. When the interpreter executes a function it has to create a scope chain for every inner function, so that the inner functions can access the workers scope chain.
+
+If the inner function, in the example above, was in the factory's lexical scope instead, its scope chain would be created when the factory is executed, in effect priming any functions before they are used by any worker.
 
 ###### Factory and Worker Function Scopes
 ```javascript
