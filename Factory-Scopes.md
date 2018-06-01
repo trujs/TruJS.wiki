@@ -8,7 +8,7 @@ The factory function's execution context creates the **factory's lexical scope**
 
 A variable declared with either `var` or `const` are scoped to the closest containing function. Variables declared with `let` are scoped to the closest containing block, i.e. `{ block }`.
 
-A function's scope chain begins with its own lexical scope, then travels up each containing function's lexical scope, and finally ends at the global scope. Variables at every level of the scope chain are accessible to the function at the end of the chain.
+A function's scope chain begins with its own lexical scope, then travels up each containing function's lexical scope, and finally ends at the global scope. Variables at every level of the scope chain are accessible to the function at the beginning of the chain.
 
 ## In-Depth
 
