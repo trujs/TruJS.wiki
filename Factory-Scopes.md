@@ -12,7 +12,7 @@ A function's scope chain begins with its own lexical scope, then travels up each
 
 ## In-Depth
 
-The factory function's lexical scope is meant to create a sandboxed environment, in which any external dependency is provided rather than created to promote code decoupling.
+The factory function's lexical scope is meant to create a sandboxed environment, in which any external dependency is provided, rather than created internally, to promote code decoupling.
 
 Placing the worker function or object within the factory's lexical scope gives them access to the external dependencies provided to the factory.
 
