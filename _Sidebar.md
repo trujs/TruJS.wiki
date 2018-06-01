@@ -11,7 +11,6 @@
         * [Consumer](/trujs/TruJS/wiki/Consumer)
         * [Dependency Tree](/trujs/TruJS/wiki/Dependency-Tree)
         * [Dependency Path](/trujs/TruJS/wiki/Dependency-Path-Notation)
-        * [Dependency Chain](/trujs/TruJS/wiki/Dependency-Chain)
         * [Test Driven Dev](/trujs/TruJS/wiki/Test-Driven-Development)
     * [Layer 3](/trujs/TruJS/wiki/layer-3)
 * [TruJS.compile](/trujs/TruJS.compile/wiki)
