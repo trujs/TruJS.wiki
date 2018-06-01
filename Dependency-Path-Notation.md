@@ -30,29 +30,3 @@ _task2 == ns.workflow.step1.task2
 __step2_task1 == ns.workflow.step2.task1
 ___controllers_user == ns.controllers.user
 ```
-#### Dependency Tree
-
-A dependency tree is a collection of dependencies, with a hierarchy for organization, using abstract name spaces.
-
-###### EXAMPLE
-
-```json
-{
-    "views": {
-        "login": {}
-        , "user": {}
-    }
-    , "controllers": {
-        "login": {}
-        , "user": {}
-    }
-    , "data": {
-        "login": {}
-        , "user": {}
-    }
-}
-```
-
-#### Abstract Dependency Collection
-
-An abstract dependency collection is a dependency tree that maps abstract name spaces to concrete values. More on this in Layer 3.
