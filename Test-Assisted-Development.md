@@ -4,3 +4,5 @@ The idea is to use tests to help with development. Write a little code, mock som
 
 > One of my objectives for this experiment was to learn Test Driven Development, along with getting better at writing unit tests. The idea was to be a TDD purist and to write unit tests for every factory built, but nothing is ever that black-and-white.
 
+## In-Depth
+
