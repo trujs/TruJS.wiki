@@ -1,6 +1,16 @@
-Anything within the _factory's execution context_ is said to be within the **factory's lexical scope**. Anything within a _worker function's execution context_ is said to be within the **worker's lexical scope**.
+The factory function's execution context creates the **factory's lexical scope**. The worker function's execution context creates the **worker's lexical scope**.
 
-Anything within a _worker object method_ is considered to be within the **worker object's dynamic scope** and the **method's lexical scope**.
+## Primer
+
+**Lexical scope** is a way of describing the context in which variables are declared and accessible.
+
+`JavaScript` lexical scopes are created at the execution context, unlike many other languages that are scoped at the block level. Every function creates a new lexical scope and adds a level to the **scope chain**.
+
+A variable declared with either `var` or `const` are scoped to the closest containing function. Variables declared with `let` are scoped to the closest block, i.e. `{ block }`.
+
+A function's scope chain begins with its own lexical scope, then travels up each containing function's lexical scope, and finally ends at the global scope. Variables at every level of the scope chain are accessible to the function at the end of the chain.
+
+## In-Depth
 
 To help flatten the **scope chain**, place all functions within the factory's scope, and limit the worker's scope to only closures that truly require the **worker's lexical scope**.
 
