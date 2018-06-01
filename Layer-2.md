@@ -6,8 +6,8 @@ A dependency is generally contained in it's own file, prior to compilation. This
 
 ## Explore
 
-* [Consumer](/trujs/TruJS/wiki/Consumer)
 * [Code to Contract](/trujs/TruJS/wiki/Code-to-Contract)
+* [Consumer](/trujs/TruJS/wiki/Consumer)
 * [Dependency Path](/trujs/TruJS/wiki/Dependency-Path-Notation)
 * [Dependency Chain](/trujs/TruJS/wiki/Dependency-Chain)
 * [Test Driven Dev](/trujs/TruJS/wiki/Test-Driven-Development)
