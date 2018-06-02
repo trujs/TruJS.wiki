@@ -24,6 +24,8 @@ Alternatively, if the function parameter represented a concrete name space, eith
 
 ###### Open-Closed Principle
 
-The open-closed principle states that a unit should be opened to extension, but closed to alteration. To me this means rather than refactoring code when there is a logic (or some other) change, which requires updating the code base, a new unit is created instead, along with new unit tests.
+The open-closed principle states that a unit should be opened to extension, but closed to alteration. To me this means rather than refactoring code, whenever there is a logic (or some other) change, a new unit is created instead, along with new unit tests.
+
+In the TruJS micro-module environment, replacing a unit is not a big deal. You create a new dependency, with a new contract, new/updated logic, using new unit tests to aid in development, and finally update the dependency resolution mechanism to resolve the new dependency for every consumer.
 
 > I used to think the open-closed principle was impractical, instead I would refactor entire code sets, to increase performance, to change dependencies, etc... This would then invalidate many unit tests, which, let's face it, no one likes refactoring unit tests, so they would end up being turned off. Eventually I just stopped writing unit tests. It wasn't until I green fielded a complex product that I became aware of code-base critical mass; when you can't make a change without breaking some other part of the application.
