@@ -16,7 +16,7 @@ function _Factory(TruJS_fs_fileLoader, TruJS_db_conn_mySql) {
 }
 ```
 
-This enables code decoupling. If a concrete dependency ever needed to be replaced, for whatever reason, there would only need to be one change, in the Abstract Dependency Tree (discuss in layer 3). 
+This enables code decoupling. If a concrete dependency ever needed to be replaced, for whatever reason, there would only need to be one change, in the Abstract Dependency Tree (discussed in layer 3). 
 
 Alternatively, if the function parameter represented a concrete name space, either then name would be left as-is (possibly causing confusion in the future), or every instance of the old name, in the code, would need to be replaced; violating the open-closed principle and inviting human error.
 
