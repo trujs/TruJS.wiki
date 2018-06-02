@@ -28,6 +28,6 @@ The open-closed principle states that a unit should be opened to extension, but 
 
 ## In-Depth
 
-In the TruJS micro-module environment, replacing a unit is not a big deal. You create a new dependency, with a new contract, new/updated logic, using new unit tests to aid in development, and finally update the dependency resolution mechanism to resolve the new dependency for every consumer.
+In the TruJS micro-module environment, following the open-closed principle is simple. You create a new dependency, with a new contract, new/updated logic, using new unit tests to aid in development, and finally update the dependency resolution mechanism to resolve the new dependency for every consumer.
 
 > I used to think the open-closed principle was impractical, instead I would refactor entire code sets, to increase performance, to change dependencies, etc... This would then invalidate many unit tests, which, let's face it, no one likes refactoring unit tests, so they would end up being turned off. Eventually I just stopped writing unit tests. It wasn't until I green fielded a complex product that I became aware of code-base critical mass; when you can't make a change without breaking some other part of the application.
