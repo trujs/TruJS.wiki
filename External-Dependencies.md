@@ -1,6 +1,6 @@
 External dependencies are passed to the factory as function parameters. Each parameter represents an abstract dependency that will need to be resolved at run-time, just-in-time, before the factory function is executed.
 
-Since parameter names represent abstract dependencies, not concrete, they should not represent any one concrete value.
+Since parameter names represent abstract dependencies, not concrete, they should not use concrete name spaces.
 
 ###### Good
 ```javascript
