@@ -6,7 +6,7 @@ The methodologies are built based on the modern `JavaScript` interpreter, making
 
 It has a view system for UI development, a routing system for creating Service Oriented Architectures, a compiler to assemble projects, and a test system for various types of testing.
 
-> _Personal Note_: To the many that have been a source of inspiration, knowledge, and patience, **thank you**. Without the ideas and people that came before me, I would not have been able to accomplish what I have in this life. TruJS is my gift back to the open source community, for all of their wonderful and inspiring work.
+> Personal Note: To the many that have been a source of inspiration, knowledge, and patience, **thank you**. Without the ideas and people that came before me, I would not have been able to accomplish what I have in this life. TruJS is my gift back to the open source community, for all of their wonderful and inspiring work.
 
 _The TruJS platform requires advance knowledge of the `JavaScript` language. For many years I treated `JavaScript` like a third rate language, not taking the time to actually learn it. If you are like me and could use some deep `JavaScript` knowledge, may I suggest [Effective JavaScript](https://www.amazon.com/s/ref=nb_sb_noss_2?url=search-alias%3Ddigital-text&field-keywords=Effective+JavaScript) and the [You Don't Know JS](https://www.amazon.com/s/ref=nb_sb_noss?url=search-alias%3Ddigital-text&field-keywords=you+don%27t+know+js&rh=n%3A133140011%2Ck%3Ayou+don%27t+know+js) Series._
 
