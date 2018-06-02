@@ -8,6 +8,8 @@ It has a view system for UI development, a routing system for creating Service O
 
 _The TruJS platform requires advance knowledge of the `JavaScript` language. For many years I treated `JavaScript` like a third rate language, not taking the time to actually learn it. If you are like me and could use some deep `JavaScript` knowledge, may I suggest [Effective JavaScript](https://www.amazon.com/s/ref=nb_sb_noss_2?url=search-alias%3Ddigital-text&field-keywords=Effective+JavaScript) and the [You Don't Know JS](https://www.amazon.com/s/ref=nb_sb_noss?url=search-alias%3Ddigital-text&field-keywords=you+don%27t+know+js&rh=n%3A133140011%2Ck%3Ayou+don%27t+know+js) Series._
 
+_Personal Note_: To the many that have inspired me (directly or indirectly), taught me, or simply helped me think through things, **thank you**. Without the ideas that came before me, I would not have been able to accomplish what I have in this life. TruJS is my gift back to the open source community for all their wonderful and inspiring work. 
+
 ## Explore
 
 * [Layers Overview](/trujs/TruJS/wiki/layers-overview)
