@@ -29,7 +29,7 @@ To keep the **scope chain** relatively flat, place all functions within the fact
 ###### Relatively Flat Scope Chain
 
 * Global scope
-    * Name space root scope
+    * Name space, root, scope
         * Factory scope
             * Worker scope
 
@@ -50,7 +50,7 @@ To keep the **scope chain** relatively flat, place all functions within the fact
 ###### Less Flat Scope Chain
 
 * Global scope
-    * Name space root scope
+    * Name space, root, scope
         * Factory scope
             * Worker scope
                 * Inner function scope
