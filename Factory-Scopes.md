@@ -22,7 +22,7 @@ The factory function's lexical scope is meant to create a sandboxed environment,
 
 Placing the worker function or object within the factory's lexical scope gives them access to the external dependencies provided to the factory.
 
-The scope chain for a worker function starts within the worker function, then up to the factory, then, preferably, an intermediate name space scope, and then the global scope.
+The scope chain for a worker function starts within the worker function, then up to the factory, then, preferably, an intermediate name space (root) scope, and then the global scope.
 
 To keep the **scope chain** relatively flat, place all functions within the factory's scope, and limit the worker's scope to only closures that truly require the **worker's lexical scope**.
 
