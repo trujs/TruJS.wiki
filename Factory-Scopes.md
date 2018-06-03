@@ -73,9 +73,9 @@ To keep the **scope chain** relatively flat, place all functions within the fact
 });
 ```
 
-Other than the obvious readability issue, this scope chain is somewhat costly. When the interpreter executes a function it has to create a scope chain for every inner function, so that the inner functions can access the workers scope chain.
+Other than the obvious readability issue, this scope chain is somewhat costly. When the interpreter executes a function it has to create a scope chain for every inner function, so that the inner functions can access the parent function's scope chain.
 
-If the inner function, in the example above, was in the factory's lexical scope instead, its scope chain would be created when the factory is executed, in effect priming functions before they are used by any worker.
+If the _inner_ function, in the example above, was in the factory's lexical scope instead, its scope chain would be created when the factory is executed, in effect priming functions before they are used by any worker.
 
 ###### Factory and Worker Function Scopes
 ```javascript
