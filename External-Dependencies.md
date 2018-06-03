@@ -22,7 +22,7 @@ Alternatively, if the function parameter represented a concrete name space, eith
 
 ## Primer
 
-###### Open-Closed Principle
+##### Open-Closed Principle
 
 The open-closed principle states that a unit should be opened to extension, but closed to alteration. To me this means rather than refactoring code, whenever there is a logic (or some other) change, a new unit is created instead, along with new unit tests.
 
