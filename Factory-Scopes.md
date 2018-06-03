@@ -4,11 +4,15 @@ The worker function's execution context creates the **worker's lexical scope**. 
 
 ## Primer
 
+###### Lexical Scope
+
 **Lexical scope** is a way of describing the context in which variables are declared and accessible.
 
 `JavaScript` lexical scopes are created at the execution context, unlike many other languages that are scoped at the block level. Every function creates a new lexical scope and adds a level to the **scope chain**.
 
 A variable declared with either `var` or `const` are scoped to the closest containing function. Variables declared with `let` are scoped to the closest containing block, i.e. `{ block }`.
+
+###### Scope Chain
 
 A function's scope chain begins with its own lexical scope, then travels up each containing function's lexical scope, and finally ends at the global scope. Variables at every level of the scope chain are accessible to the function at the beginning of the chain.
 
