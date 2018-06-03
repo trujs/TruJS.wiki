@@ -1,4 +1,6 @@
-The factory function's execution context creates the **factory's lexical scope**. The worker function's execution context creates the **worker's lexical scope**.
+The factory function's execution context creates the **factory's lexical scope**. Within the factory's lexical scope are private variables and functions.
+
+The worker function's execution context creates the **worker's lexical scope**. The worker function creates a closure that includes the factory function's lexical scope, providing access to the factory variables and functions.
 
 ## Primer
 
